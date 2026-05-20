@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Batteries Expert &#8211; Spécialiste en énergie mobile à Laval (53)</title>
+	<atom:link href="https://www.batteries-expert.fr/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.batteries-expert.fr</link>
+	<description></description>
+	<lastBuildDate>Wed, 30 Jul 2025 13:06:06 +0000</lastBuildDate>
+	<language>fr-FR</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=6.9.1</generator>
+
+<image>
+	<url>https://www.batteries-expert.fr/wp-content/uploads/2025/07/cropped-Favicon-2-32x32.png</url>
+	<title>Batteries Expert &#8211; Spécialiste en énergie mobile à Laval (53)</title>
+	<link>https://www.batteries-expert.fr</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Hello world!</title>
+		<link>https://www.batteries-expert.fr/hello-world/</link>
+					<comments>https://www.batteries-expert.fr/hello-world/#comments</comments>
+		
+		<dc:creator><![CDATA[pichenette]]></dc:creator>
+		<pubDate>Wed, 30 Jul 2025 13:06:06 +0000</pubDate>
+				<category><![CDATA[Uncategorized]]></category>
+		<guid isPermaLink="false">https://www.batteries-expert.fr/?p=1</guid>
+
+					<description><![CDATA[Welcome to WordPress. This is your first post. Edit or delete it, then start writing!
+<p><a href="https://www.batteries-expert.fr/hello-world/">Source</a></p>]]></description>
+		
+					<wfw:commentRss>https://www.batteries-expert.fr/hello-world/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>
